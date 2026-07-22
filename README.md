@@ -1,62 +1,35 @@
-# Hi, I'm Kritsanaphong Yasret 👋
+# Hi, I'm Kritsanaphong 👋
 
-**AI / Machine Learning Engineer** · Computer Science undergrad seeking an internship
+I'm a Computer Science student who likes taking AI ideas and turning them into things people can actually use — chat with, upload to, talk to. Most of what's here is me learning by building: LLM agents, RAG, a bit of computer vision, some speech-to-text. If it involves an LLM doing something useful on real infrastructure, I'm probably into it.
 
-I build AI-powered products end to end — LLM agents, Retrieval-Augmented Generation, computer vision, and speech-to-text — and ship them on real infrastructure (Postgres + pgvector, AWS, Vercel). Currently a BSc Computer Science student at **Rajamangala University of Technology Isan** (GPA 3.71 / 4.00, expected 2027).
-
-🔬 Presented **DearFile** at **NSC 2026** & **ESTACON 2026** · 🌏 **GeoHackathon 2025** finalist · 🎮 **Korat Game Jam 2026** award
+Right now I'm studying at **Rajamangala University of Technology Isan** (BSc Computer Science, graduating 2027) and looking for an **AI/ML internship**.
 
 ---
 
-## 🔭 Featured projects
+## A little tour of my projects
 
-**[DearFile](https://github.com/Kkirari/DearFile2.0)** — *AI-powered personal knowledge storage* · presented at NSC 2026 & ESTACON 2026
-`Next.js` `TypeScript` `PostgreSQL/pgvector` `AWS S3` `Anthropic Claude` `Voyage AI` `LINE LIFF`
-A conversational "second brain" inside LINE. A hand-written **agentic tool loop** with a persistent **memory system**, a **RAG pipeline** (Voyage embeddings + pgvector, RRF fusion, reranking), and an **MCP server** exposing stored knowledge to external AI clients. → [v1](https://github.com/Kkirari/DearFile) · [v2 (rewrite)](https://github.com/Kkirari/DearFile2.0)
+**🗂️ [DearFile](https://github.com/Kkirari/DearFile2.0)** — my main project, and the one I'm proudest of.
+It's a personal "second brain" that lives inside LINE: you send it files, notes, and links, and later just *ask* for them back in plain Thai or English. Under the hood it's a real AI agent — it plans which tools to use, remembers durable facts about you, and finds things with a proper RAG pipeline (embeddings + pgvector, rank fusion, reranking). I even added an MCP server so other AI clients can read your knowledge. I rebuilt it twice ([v1](https://github.com/Kkirari/DearFile) → [v2](https://github.com/Kkirari/DearFile2.0)) and presented it at **NSC 2026** and **ESTACON 2026**.
 
-**[Whisper Subtitles](https://github.com/Kkirari/whiper)** — *local AI transcription & subtitle generation*
-`Python` `faster-whisper` `FFmpeg` `CUDA`
-GPU-accelerated speech-to-text CLI generating `.srt` subtitles, tuned for Thai/Chinese/English with batch processing.
+**🎙️ [Whisper Subtitles](https://github.com/Kkirari/whiper)** — a little tool I actually use.
+A command-line transcriber that turns audio into `.srt` subtitles, GPU-accelerated and tuned for Thai (with Chinese/English in the mix). Built on `faster-whisper` + FFmpeg.
 
-**[RPS Vision](https://github.com/Kkirari/HandDetecttionViaRPS)** — *real-time hand-gesture recognition*
-`Python` `OpenCV` `MediaPipe` `Flask`
-Real-time hand-landmark detection from webcam, with a REST API exposing gesture predictions to other apps.
+**✋ [RPS Vision](https://github.com/Kkirari/HandDetecttionViaRPS)** — my computer-vision playground.
+Real-time hand-gesture recognition from a webcam using OpenCV + MediaPipe, wrapped in a small Flask API so other apps can read the predictions.
 
-**[GrowTalk](https://github.com/Kkirari/GrowTalk)** — *geospatial RAG chatbot* · GeoHackathon 2025 (THEOS-2) finalist
-`Flutter` `RAG`
-A chatbot answering land & geospatial questions grounded in retrieved context.
+**🌏 [GrowTalk](https://github.com/Kkirari/GrowTalk)** — from a hackathon weekend.
+A Flutter RAG chatbot for land & geospatial questions. It got us to the **Wild Card final at GeoHackathon 2025** (THEOS-2 Challenge).
 
-**[LAN Chat](https://github.com/Kkirari/Lan_chat)** — *local-network messaging & file sharing*
-`Python` `TCP/UDP sockets`
-Serverless, device-to-device chat and file transfer with automatic peer discovery — standard library only.
+*(There's also [LAN Chat](https://github.com/Kkirari/Lan_chat), a dependency-free peer-to-peer messenger for local networks — pure Python sockets, built for fun.)*
 
 ---
 
-## 🛠️ Skills
+## A few things about me
 
-**AI / ML** — LLM integration · RAG · semantic search · vector embeddings · agentic memory · prompt engineering · speech-to-text (ASR) · computer vision · gesture recognition
-**Languages** — Python (proficient) · TypeScript · JavaScript · SQL
-**Backend** — REST APIs · auth & authorization · webhook processing · multi-tenant systems · socket / network programming · serverless
-**Frameworks** — React · Next.js · LINE LIFF SDK · Flutter
-**Cloud & Data** — PostgreSQL · pgvector · AWS S3 · Vercel · SQL migrations · caching · GPU inference
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-191919?style=flat&logo=anthropic&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-
----
-
-## 🏆 Achievements
-
-- **Presenter** — National Software Contest (NSC) Thailand **2026** · *DearFile*
-- **Mini Game Award** — Korat Game Jam **2026** · *"Journey from the Past"* RPG gacha prototype (48 h)
-- **Wild Card Finalist** — GeoHackathon **2025** (THEOS-2 Challenge) · *GrowTalk*
+- 🧠 Mostly working with **LLMs, RAG, and agents** these days — the DearFile rabbit hole goes deep.
+- 🛠️ Tools I reach for: **Python** · **TypeScript** · **Next.js / React** · **PostgreSQL + pgvector** · **AWS** · **Anthropic Claude** · **Flutter**.
+- 🎮 I say yes to hackathons — also picked up a mini-game award at **Korat Game Jam 2026** for a 48-hour RPG prototype.
+- 🌱 Always learning; a lot of these repos are me figuring something out in public.
 
 ---
 
@@ -67,8 +40,7 @@ Serverless, device-to-device chat and file transfer with automatic peer discover
 
 ---
 
-## 📫 Contact
+## 📫 Say hi
 
 - 📧 [yaset.kiss@gmail.com](mailto:yaset.kiss@gmail.com)
 - 📱 +66 85 848 9791
-- 💻 [github.com/Kkirari](https://github.com/Kkirari)
